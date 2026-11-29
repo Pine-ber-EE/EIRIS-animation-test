@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d1dujsc5v12al" path="res://scripts/eiris.gd" id="1_4c57u"]
 [ext_resource type="Texture2D" uid="uid://kxse8hmn5vr6" path="res://assets/eiris/eyewhites.png" id="1_272bh"]
+[ext_resource type="Script" uid="uid://dt0568x4t61w4" path="res://scripts/main.gd" id="1_kq58d"]
 [ext_resource type="Texture2D" uid="uid://bsnme86obvhj2" path="res://assets/eiris/blink1.png" id="1_lquwl"]
 [ext_resource type="Texture2D" uid="uid://0sas6aya3d44" path="res://assets/eiris/blink2.png" id="2_7mycd"]
 [ext_resource type="Texture2D" uid="uid://kpit71l26bbs" path="res://assets/eiris/eiris.png" id="2_kek77"]
@@ -22,13 +23,53 @@
 [ext_resource type="Texture2D" uid="uid://bd4aaynw4ih5t" path="res://assets/mushrooms/mushcap1.png" id="10_ryguw"]
 [ext_resource type="Texture2D" uid="uid://bvjk36u0lb5e1" path="res://assets/mushrooms/mushcap2.png" id="11_d13ii"]
 [ext_resource type="Texture2D" uid="uid://dagccdwty1hk6" path="res://assets/backback.png" id="12_dg77c"]
+[ext_resource type="Texture2D" uid="uid://cgi3uwekk4cvn" path="res://assets/mushrooms/cap1high1.png" id="12_lswn8"]
+[ext_resource type="Texture2D" uid="uid://c184xm7xl332m" path="res://assets/mushrooms/cap1high2.png" id="13_a6jrf"]
 [ext_resource type="Script" uid="uid://cmo17fcn4u138" path="res://scripts/camera_2d.gd" id="13_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://babjlxflllp62" path="res://assets/mushrooms/cap1high3.png" id="14_xuqvo"]
+[ext_resource type="Texture2D" uid="uid://bqs21d6ysmtdx" path="res://assets/mushrooms/cap2high1.png" id="15_qsp4k"]
+[ext_resource type="Texture2D" uid="uid://cd6eov5r8bdmn" path="res://assets/mushrooms/cap2high2.png" id="16_kq58d"]
+[ext_resource type="Texture2D" uid="uid://g3wukn0clpe3" path="res://assets/mushrooms/cap2high3.png" id="17_seu75"]
 
 [sub_resource type="Gradient" id="Gradient_w48qg"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vivmo"]
 load_path = "res://.godot/imported/dirt1.png-de25c9f2d92191bb84a9454ea1d0ce62.ctex"
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1bkr4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_lswn8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_a6jrf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_xuqvo")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_632h5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_qsp4k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_kq58d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_seu75")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dtx53"]
 animations = [{
@@ -63,6 +104,7 @@ animations = [{
 }]
 
 [node name="main" type="Node2D" unique_id=776649222]
+script = ExtResource("1_kq58d")
 
 [node name="layer1" type="Parallax2D" parent="." unique_id=506490298]
 
@@ -88,13 +130,14 @@ initial_velocity_max = 400.0
 color_ramp = SubResource("Gradient_w48qg")
 
 [node name="layer3" type="Parallax2D" parent="." unique_id=1850616536]
+scroll_scale = Vector2(0.96, 0.96)
 
 [node name="mush1" type="Sprite2D" parent="layer3" unique_id=1479094654]
-position = Vector2(-563, 262)
+position = Vector2(-527, 262)
 texture = ExtResource("3_2cqfq")
 
 [node name="mush2" type="Sprite2D" parent="layer3" unique_id=146898581]
-position = Vector2(-481, 236)
+position = Vector2(-450, 236)
 texture = ExtResource("4_2cqfq")
 
 [node name="mush3" type="Sprite2D" parent="layer3" unique_id=474675858]
@@ -102,17 +145,18 @@ position = Vector2(144, 241)
 texture = ExtResource("5_cegan")
 
 [node name="mush4" type="Sprite2D" parent="layer3" unique_id=1807340386]
-position = Vector2(466, 235)
+position = Vector2(525, 235)
 texture = ExtResource("6_82xsv")
 
 [node name="layer4" type="Parallax2D" parent="." unique_id=1103545183]
+scroll_scale = Vector2(0.99, 0.99)
 
 [node name="stem1" type="Sprite2D" parent="layer4" unique_id=1191863476]
 position = Vector2(-98, 214)
 texture = ExtResource("7_getpj")
 
 [node name="stem2" type="Sprite2D" parent="layer4" unique_id=400518483]
-position = Vector2(297, 149)
+position = Vector2(319, 149)
 texture = ExtResource("8_ryguw")
 
 [node name="layer5" type="Parallax2D" parent="." unique_id=625079588]
@@ -131,8 +175,20 @@ position = Vector2(-121, 73)
 texture = ExtResource("10_ryguw")
 
 [node name="cap2" type="Sprite2D" parent="layer5" unique_id=1239610516]
-position = Vector2(295, -50)
+position = Vector2(315, -50)
 texture = ExtResource("11_d13ii")
+
+[node name="layer6" type="Parallax2D" parent="." unique_id=2027374852]
+
+[node name="highlight1" type="AnimatedSprite2D" parent="layer6" unique_id=614374494]
+position = Vector2(-123, 72)
+sprite_frames = SubResource("SpriteFrames_1bkr4")
+autoplay = "default"
+
+[node name="highlight2" type="AnimatedSprite2D" parent="layer6" unique_id=1113899041]
+position = Vector2(317, -51)
+sprite_frames = SubResource("SpriteFrames_632h5")
+autoplay = "default"
 
 [node name="eiris" type="Node2D" parent="." unique_id=991449292]
 script = ExtResource("1_4c57u")

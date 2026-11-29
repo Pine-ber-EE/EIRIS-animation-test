@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="EIRIS animation test"
+run/main_scene="uid://cfkr7qkismjs6"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 

@@ -12,8 +12,6 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	mousex = get_global_mouse_position().x
 	mousey = get_global_mouse_position().y
-	print(mousex)
-	print(mousey)
 	position.x = 25*dist_calc(mousex)
 	position.y = 25*dist_calc(mousey)
 	

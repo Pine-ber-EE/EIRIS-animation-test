@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d000f5eefabsn"
-path="res://.godot/imported/close.png-5dfda58792925f4ecef1b7dd0e814906.ctex"
+uid="uid://kpit71l26bbs"
+path="res://.godot/imported/eiris.png-8ee6de95edcae0ae69b56e353930b473.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/close.png"
-dest_files=["res://.godot/imported/close.png-5dfda58792925f4ecef1b7dd0e814906.ctex"]
+source_file="res://assets/eiris/eiris.png"
+dest_files=["res://.godot/imported/eiris.png-8ee6de95edcae0ae69b56e353930b473.ctex"]
 
 [params]
 

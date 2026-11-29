@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bsnme86obvhj2"
-path="res://.godot/imported/blink1.png-38508f0388c393e005ef3157a2310e80.ctex"
+uid="uid://bvjk36u0lb5e1"
+path="res://.godot/imported/mushcap2.png-18378cafa793185d4bb82261a8254283.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/blink1.png"
-dest_files=["res://.godot/imported/blink1.png-38508f0388c393e005ef3157a2310e80.ctex"]
+source_file="res://assets/mushrooms/mushcap2.png"
+dest_files=["res://.godot/imported/mushcap2.png-18378cafa793185d4bb82261a8254283.ctex"]
 
 [params]
 

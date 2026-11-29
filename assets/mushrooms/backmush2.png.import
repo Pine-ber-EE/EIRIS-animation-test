@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cgugxjwkvn1mf"
-path="res://.godot/imported/blink3.png-1d725799381815cffafc911b6f0aab02.ctex"
+uid="uid://clycgbco8ppre"
+path="res://.godot/imported/backmush2.png-ac8eac96b748f3b0824aaa45f4a06308.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/blink3.png"
-dest_files=["res://.godot/imported/blink3.png-1d725799381815cffafc911b6f0aab02.ctex"]
+source_file="res://assets/mushrooms/backmush2.png"
+dest_files=["res://.godot/imported/backmush2.png-ac8eac96b748f3b0824aaa45f4a06308.ctex"]
 
 [params]
 

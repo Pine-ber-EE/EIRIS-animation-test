@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://kxse8hmn5vr6"
-path="res://.godot/imported/eyewhites.png-64845a37f2bbfd856f2a84adc16db88a.ctex"
+uid="uid://df75fvn5wj0fv"
+path="res://.godot/imported/backmush3.png-7988a9a750eed2befe738dc9e142f9ad.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/eyewhites.png"
-dest_files=["res://.godot/imported/eyewhites.png-64845a37f2bbfd856f2a84adc16db88a.ctex"]
+source_file="res://assets/mushrooms/backmush3.png"
+dest_files=["res://.godot/imported/backmush3.png-7988a9a750eed2befe738dc9e142f9ad.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://kpit71l26bbs"
-path="res://.godot/imported/eiris.png-af7787d7ce216eb65464084676bf81eb.ctex"
+uid="uid://kxse8hmn5vr6"
+path="res://.godot/imported/eyewhites.png-eb3bfa42d6031beffbafb1c2a04ba58a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/eiris.png"
-dest_files=["res://.godot/imported/eiris.png-af7787d7ce216eb65464084676bf81eb.ctex"]
+source_file="res://assets/eiris/eyewhites.png"
+dest_files=["res://.godot/imported/eyewhites.png-eb3bfa42d6031beffbafb1c2a04ba58a.ctex"]
 
 [params]
 

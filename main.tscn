@@ -1,22 +1,34 @@
 [gd_scene format=3 uid="uid://cfkr7qkismjs6"]
 
 [ext_resource type="Script" uid="uid://d1dujsc5v12al" path="res://scripts/eiris.gd" id="1_4c57u"]
-[ext_resource type="Texture2D" uid="uid://kxse8hmn5vr6" path="res://assets/eyewhites.png" id="1_272bh"]
-[ext_resource type="Texture2D" uid="uid://bsnme86obvhj2" path="res://assets/blink1.png" id="1_lquwl"]
-[ext_resource type="Texture2D" uid="uid://0sas6aya3d44" path="res://assets/blink2.png" id="2_7mycd"]
-[ext_resource type="Texture2D" uid="uid://kpit71l26bbs" path="res://assets/eiris.png" id="2_kek77"]
+[ext_resource type="Texture2D" uid="uid://kxse8hmn5vr6" path="res://assets/eiris/eyewhites.png" id="1_272bh"]
+[ext_resource type="Texture2D" uid="uid://bsnme86obvhj2" path="res://assets/eiris/blink1.png" id="1_lquwl"]
+[ext_resource type="Texture2D" uid="uid://0sas6aya3d44" path="res://assets/eiris/blink2.png" id="2_7mycd"]
+[ext_resource type="Texture2D" uid="uid://kpit71l26bbs" path="res://assets/eiris/eiris.png" id="2_kek77"]
 [ext_resource type="Texture2D" uid="uid://8gnx5uwn3xfh" path="res://assets/backgroundgradient.png" id="2_w48qg"]
-[ext_resource type="Texture2D" uid="uid://cgqynuuku2jb" path="res://assets/highlights.png" id="3_4c57u"]
-[ext_resource type="Texture2D" uid="uid://cgugxjwkvn1mf" path="res://assets/blink3.png" id="3_272bh"]
+[ext_resource type="Texture2D" uid="uid://djvgvtlvpvura" path="res://assets/mushrooms/backmush1.png" id="3_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://cgqynuuku2jb" path="res://assets/eiris/highlights.png" id="3_4c57u"]
+[ext_resource type="Texture2D" uid="uid://cgugxjwkvn1mf" path="res://assets/eiris/blink3.png" id="3_272bh"]
 [ext_resource type="Script" uid="uid://crnewhougpmwf" path="res://scripts/iris.gd" id="3_efxa6"]
-[ext_resource type="Texture2D" uid="uid://c4beqlbq8x0se" path="res://assets/blink4.png" id="4_5vw27"]
-[ext_resource type="Texture2D" uid="uid://d000f5eefabsn" path="res://assets/close.png" id="5_kek77"]
-[ext_resource type="Texture2D" uid="uid://doybhc641mb31" path="res://assets/outline.png" id="6_7mycd"]
+[ext_resource type="Texture2D" uid="uid://clycgbco8ppre" path="res://assets/mushrooms/backmush2.png" id="4_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://c4beqlbq8x0se" path="res://assets/eiris/blink4.png" id="4_5vw27"]
+[ext_resource type="Texture2D" uid="uid://df75fvn5wj0fv" path="res://assets/mushrooms/backmush3.png" id="5_cegan"]
+[ext_resource type="Texture2D" uid="uid://d000f5eefabsn" path="res://assets/eiris/close.png" id="5_kek77"]
+[ext_resource type="Texture2D" uid="uid://dlx4ak87t7500" path="res://assets/dirt2.png" id="5_yaehf"]
+[ext_resource type="Texture2D" uid="uid://doybhc641mb31" path="res://assets/eiris/outline.png" id="6_7mycd"]
+[ext_resource type="Texture2D" uid="uid://cunj4ydlqpuyt" path="res://assets/mushrooms/backmush4.png" id="6_82xsv"]
+[ext_resource type="Texture2D" uid="uid://bfqsue5uy18qf" path="res://assets/mushrooms/mushstem1.png" id="7_getpj"]
+[ext_resource type="Texture2D" uid="uid://dudy0qe0t1hrk" path="res://assets/mushrooms/mushstem2.png" id="8_ryguw"]
+[ext_resource type="Texture2D" uid="uid://bd4aaynw4ih5t" path="res://assets/mushrooms/mushcap1.png" id="10_ryguw"]
+[ext_resource type="Texture2D" uid="uid://bvjk36u0lb5e1" path="res://assets/mushrooms/mushcap2.png" id="11_d13ii"]
 [ext_resource type="Texture2D" uid="uid://dagccdwty1hk6" path="res://assets/backback.png" id="12_dg77c"]
 [ext_resource type="Script" uid="uid://cmo17fcn4u138" path="res://scripts/camera_2d.gd" id="13_ycdy4"]
 
 [sub_resource type="Gradient" id="Gradient_w48qg"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_vivmo"]
+load_path = "res://.godot/imported/dirt1.png-de25c9f2d92191bb84a9454ea1d0ce62.ctex"
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dtx53"]
 animations = [{
@@ -52,16 +64,17 @@ animations = [{
 
 [node name="main" type="Node2D" unique_id=776649222]
 
-[node name="Parallax2D" type="Parallax2D" parent="." unique_id=506490298]
+[node name="layer1" type="Parallax2D" parent="." unique_id=506490298]
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=704231332]
+[node name="Sprite2D" type="Sprite2D" parent="layer1" unique_id=704231332]
 scale = Vector2(1.476923, 1.476923)
 texture = ExtResource("12_dg77c")
 
-[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=171115913]
-scroll_offset = Vector2(0, 379)
+[node name="layer2" type="Parallax2D" parent="." unique_id=171115913]
+scroll_scale = Vector2(0.6, 0.6)
+scroll_offset = Vector2(100, 430)
 
-[node name="CPUParticles2D" type="CPUParticles2D" parent="Parallax2D2" unique_id=1957198086]
+[node name="CPUParticles2D" type="CPUParticles2D" parent="layer2" unique_id=1957198086]
 position = Vector2(0, 24)
 amount = 100
 texture = ExtResource("2_w48qg")
@@ -73,6 +86,53 @@ gravity = Vector2(0, 200)
 initial_velocity_min = 200.0
 initial_velocity_max = 400.0
 color_ramp = SubResource("Gradient_w48qg")
+
+[node name="layer3" type="Parallax2D" parent="." unique_id=1850616536]
+
+[node name="mush1" type="Sprite2D" parent="layer3" unique_id=1479094654]
+position = Vector2(-563, 262)
+texture = ExtResource("3_2cqfq")
+
+[node name="mush2" type="Sprite2D" parent="layer3" unique_id=146898581]
+position = Vector2(-481, 236)
+texture = ExtResource("4_2cqfq")
+
+[node name="mush3" type="Sprite2D" parent="layer3" unique_id=474675858]
+position = Vector2(144, 241)
+texture = ExtResource("5_cegan")
+
+[node name="mush4" type="Sprite2D" parent="layer3" unique_id=1807340386]
+position = Vector2(466, 235)
+texture = ExtResource("6_82xsv")
+
+[node name="layer4" type="Parallax2D" parent="." unique_id=1103545183]
+
+[node name="stem1" type="Sprite2D" parent="layer4" unique_id=1191863476]
+position = Vector2(-98, 214)
+texture = ExtResource("7_getpj")
+
+[node name="stem2" type="Sprite2D" parent="layer4" unique_id=400518483]
+position = Vector2(297, 149)
+texture = ExtResource("8_ryguw")
+
+[node name="layer5" type="Parallax2D" parent="." unique_id=625079588]
+
+[node name="ground" type="Sprite2D" parent="layer5" unique_id=311279853]
+position = Vector2(-22, 316.00003)
+scale = Vector2(1.3295342, 2.131579)
+texture = SubResource("CompressedTexture2D_vivmo")
+
+[node name="platform" type="Sprite2D" parent="layer5" unique_id=1307048389]
+position = Vector2(-402, -204)
+texture = ExtResource("5_yaehf")
+
+[node name="cap1" type="Sprite2D" parent="layer5" unique_id=2094130804]
+position = Vector2(-121, 73)
+texture = ExtResource("10_ryguw")
+
+[node name="cap2" type="Sprite2D" parent="layer5" unique_id=1239610516]
+position = Vector2(295, -50)
+texture = ExtResource("11_d13ii")
 
 [node name="eiris" type="Node2D" parent="." unique_id=991449292]
 script = ExtResource("1_4c57u")

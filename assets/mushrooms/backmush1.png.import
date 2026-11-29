@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c7ab1dygmegyu"
-path="res://.godot/imported/eye.png-a84d27eb76574b804de06889c29718a8.ctex"
+uid="uid://djvgvtlvpvura"
+path="res://.godot/imported/backmush1.png-7e3178f46f957bfdd1a2412671c17d02.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/eye.png"
-dest_files=["res://.godot/imported/eye.png-a84d27eb76574b804de06889c29718a8.ctex"]
+source_file="res://assets/mushrooms/backmush1.png"
+dest_files=["res://.godot/imported/backmush1.png-7e3178f46f957bfdd1a2412671c17d02.ctex"]
 
 [params]
 

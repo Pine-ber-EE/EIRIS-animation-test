@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cgqynuuku2jb"
-path="res://.godot/imported/highlights.png-c894f92d12d321870aabfcbd63968d19.ctex"
+uid="uid://c4beqlbq8x0se"
+path="res://.godot/imported/blink4.png-5affbfc29b62de3ec8a395acaedf62cd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/highlights.png"
-dest_files=["res://.godot/imported/highlights.png-c894f92d12d321870aabfcbd63968d19.ctex"]
+source_file="res://assets/eiris/blink4.png"
+dest_files=["res://.godot/imported/blink4.png-5affbfc29b62de3ec8a395acaedf62cd.ctex"]
 
 [params]
 

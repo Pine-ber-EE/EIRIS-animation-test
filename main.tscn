@@ -5,11 +5,18 @@
 [ext_resource type="Texture2D" uid="uid://bsnme86obvhj2" path="res://assets/blink1.png" id="1_lquwl"]
 [ext_resource type="Texture2D" uid="uid://0sas6aya3d44" path="res://assets/blink2.png" id="2_7mycd"]
 [ext_resource type="Texture2D" uid="uid://kpit71l26bbs" path="res://assets/eiris.png" id="2_kek77"]
+[ext_resource type="Texture2D" uid="uid://8gnx5uwn3xfh" path="res://assets/backgroundgradient.png" id="2_w48qg"]
 [ext_resource type="Texture2D" uid="uid://cgqynuuku2jb" path="res://assets/highlights.png" id="3_4c57u"]
 [ext_resource type="Texture2D" uid="uid://cgugxjwkvn1mf" path="res://assets/blink3.png" id="3_272bh"]
+[ext_resource type="Script" uid="uid://crnewhougpmwf" path="res://scripts/iris.gd" id="3_efxa6"]
 [ext_resource type="Texture2D" uid="uid://c4beqlbq8x0se" path="res://assets/blink4.png" id="4_5vw27"]
 [ext_resource type="Texture2D" uid="uid://d000f5eefabsn" path="res://assets/close.png" id="5_kek77"]
 [ext_resource type="Texture2D" uid="uid://doybhc641mb31" path="res://assets/outline.png" id="6_7mycd"]
+[ext_resource type="Texture2D" uid="uid://dagccdwty1hk6" path="res://assets/backback.png" id="12_dg77c"]
+[ext_resource type="Script" uid="uid://cmo17fcn4u138" path="res://scripts/camera_2d.gd" id="13_ycdy4"]
+
+[sub_resource type="Gradient" id="Gradient_w48qg"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_dtx53"]
 animations = [{
@@ -45,6 +52,28 @@ animations = [{
 
 [node name="main" type="Node2D" unique_id=776649222]
 
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=506490298]
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=704231332]
+scale = Vector2(1.476923, 1.476923)
+texture = ExtResource("12_dg77c")
+
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=171115913]
+scroll_offset = Vector2(0, 379)
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="Parallax2D2" unique_id=1957198086]
+position = Vector2(0, 24)
+amount = 100
+texture = ExtResource("2_w48qg")
+speed_scale = 0.5
+emission_shape = 3
+emission_rect_extents = Vector2(800, 1)
+direction = Vector2(0, -1)
+gravity = Vector2(0, 200)
+initial_velocity_min = 200.0
+initial_velocity_max = 400.0
+color_ramp = SubResource("Gradient_w48qg")
+
 [node name="eiris" type="Node2D" parent="." unique_id=991449292]
 script = ExtResource("1_4c57u")
 
@@ -52,9 +81,12 @@ script = ExtResource("1_4c57u")
 scale = Vector2(0.044444375, 0.04444444)
 texture = ExtResource("1_272bh")
 
-[node name="iris" type="Sprite2D" parent="eiris" unique_id=351712554]
+[node name="iris" type="CharacterBody2D" parent="eiris" unique_id=626956758]
 position = Vector2(0, -1)
 scale = Vector2(0.049875308, 0.04987539)
+script = ExtResource("3_efxa6")
+
+[node name="Sprite2D" type="Sprite2D" parent="eiris/iris" unique_id=195657540]
 texture = ExtResource("2_kek77")
 
 [node name="highlights" type="Sprite2D" parent="eiris" unique_id=1761569650]
@@ -72,3 +104,4 @@ texture = ExtResource("6_7mycd")
 
 [node name="Camera2D" type="Camera2D" parent="eiris" unique_id=1709575712]
 scale = Vector2(0.047863297, 0.04786325)
+script = ExtResource("13_ycdy4")

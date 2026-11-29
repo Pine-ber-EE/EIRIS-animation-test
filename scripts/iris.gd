@@ -31,4 +31,5 @@ func dist_calc(num: float):
 	#print(num)
 	#print( 2/(1+exp(-abs(0.01*num)))-1 )
 	return 2/(1+exp(-abs(0.01*num)))-1	
+
 	

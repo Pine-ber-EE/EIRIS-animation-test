@@ -30,6 +30,12 @@
 [ext_resource type="Texture2D" uid="uid://bqs21d6ysmtdx" path="res://assets/mushrooms/cap2high1.png" id="15_qsp4k"]
 [ext_resource type="Texture2D" uid="uid://cd6eov5r8bdmn" path="res://assets/mushrooms/cap2high2.png" id="16_kq58d"]
 [ext_resource type="Texture2D" uid="uid://g3wukn0clpe3" path="res://assets/mushrooms/cap2high3.png" id="17_seu75"]
+[ext_resource type="Texture2D" uid="uid://c4y34003urdys" path="res://assets/mushrooms/yellowmushrooms/yelmush1.png" id="19_0rl1p"]
+[ext_resource type="Texture2D" uid="uid://c8je3dubamidw" path="res://assets/character.png" id="19_jq2sk"]
+[ext_resource type="Script" uid="uid://d20n423w1etgw" path="res://scripts/layer_7.gd" id="19_ok6jj"]
+[ext_resource type="Texture2D" uid="uid://c2bhvdylvmsrd" path="res://assets/mushrooms/yellowmushrooms/yelmush2.png" id="20_ok6jj"]
+[ext_resource type="AudioStream" uid="uid://cbtqbnnbx0duh" path="res://assets/music/Cipher.mp3" id="31_seu75"]
+[ext_resource type="AudioStream" uid="uid://bwmpfv7qkb5fn" path="res://assets/whoo.mp3" id="33_jq2sk"]
 
 [sub_resource type="Gradient" id="Gradient_w48qg"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
@@ -109,8 +115,26 @@ script = ExtResource("1_kq58d")
 [node name="layer1" type="Parallax2D" parent="." unique_id=506490298]
 
 [node name="Sprite2D" type="Sprite2D" parent="layer1" unique_id=704231332]
-scale = Vector2(1.476923, 1.476923)
+position = Vector2(0, -7918.5)
+scale = Vector2(1.476923, 28.548716)
 texture = ExtResource("12_dg77c")
+
+[node name="scrolldown" type="Parallax2D" parent="." unique_id=124381844]
+
+[node name="dirt1" type="Sprite2D" parent="scrolldown" unique_id=1838055336]
+position = Vector2(211, -1144.25)
+scale = Vector2(1.6491228, 1.4426751)
+texture = ExtResource("5_yaehf")
+
+[node name="mush1" type="Sprite2D" parent="scrolldown" unique_id=772113008]
+position = Vector2(271, -1303.0001)
+scale = Vector2(1, 1.1772146)
+texture = ExtResource("5_cegan")
+
+[node name="dirt2" type="Sprite2D" parent="scrolldown" unique_id=993116965]
+position = Vector2(-292, -2076)
+scale = Vector2(0.69590634, 0.63853604)
+texture = ExtResource("5_yaehf")
 
 [node name="layer2" type="Parallax2D" parent="." unique_id=171115913]
 scroll_scale = Vector2(0.6, 0.6)
@@ -152,7 +176,7 @@ texture = ExtResource("6_82xsv")
 scroll_scale = Vector2(0.99, 0.99)
 
 [node name="stem1" type="Sprite2D" parent="layer4" unique_id=1191863476]
-position = Vector2(-98, 214)
+position = Vector2(-89, 214)
 texture = ExtResource("7_getpj")
 
 [node name="stem2" type="Sprite2D" parent="layer4" unique_id=400518483]
@@ -171,7 +195,7 @@ position = Vector2(-402, -204)
 texture = ExtResource("5_yaehf")
 
 [node name="cap1" type="Sprite2D" parent="layer5" unique_id=2094130804]
-position = Vector2(-121, 73)
+position = Vector2(-113, 73)
 texture = ExtResource("10_ryguw")
 
 [node name="cap2" type="Sprite2D" parent="layer5" unique_id=1239610516]
@@ -181,7 +205,7 @@ texture = ExtResource("11_d13ii")
 [node name="layer6" type="Parallax2D" parent="." unique_id=2027374852]
 
 [node name="highlight1" type="AnimatedSprite2D" parent="layer6" unique_id=614374494]
-position = Vector2(-123, 72)
+position = Vector2(-116, 72)
 sprite_frames = SubResource("SpriteFrames_1bkr4")
 autoplay = "default"
 
@@ -190,7 +214,28 @@ position = Vector2(317, -51)
 sprite_frames = SubResource("SpriteFrames_632h5")
 autoplay = "default"
 
+[node name="layer7" type="Parallax2D" parent="." unique_id=1922604996]
+scroll_scale = Vector2(1.1, 1.1)
+script = ExtResource("19_ok6jj")
+
+[node name="mush1" type="Sprite2D" parent="layer7" unique_id=1720000299]
+position = Vector2(-578, 270)
+texture = ExtResource("19_0rl1p")
+
+[node name="mush2" type="Sprite2D" parent="layer7" unique_id=875479644]
+position = Vector2(-436, 290)
+texture = ExtResource("20_ok6jj")
+
+[node name="layer8" type="Parallax2D" parent="." unique_id=1847696160]
+visible = false
+
+[node name="character" type="Sprite2D" parent="layer8" unique_id=157590349]
+position = Vector2(0, -24)
+scale = Vector2(1.2263157, 1.2263159)
+texture = ExtResource("19_jq2sk")
+
 [node name="eiris" type="Node2D" parent="." unique_id=991449292]
+visible = false
 script = ExtResource("1_4c57u")
 
 [node name="whites" type="Sprite2D" parent="eiris" unique_id=718607287]
@@ -221,3 +266,11 @@ texture = ExtResource("6_7mycd")
 [node name="Camera2D" type="Camera2D" parent="eiris" unique_id=1709575712]
 scale = Vector2(0.047863297, 0.04786325)
 script = ExtResource("13_ycdy4")
+
+[node name="audio" type="Node2D" parent="." unique_id=358887041]
+
+[node name="cipher" type="AudioStreamPlayer2D" parent="audio" unique_id=174457952]
+stream = ExtResource("31_seu75")
+
+[node name="whoo" type="AudioStreamPlayer" parent="audio" unique_id=1464256494]
+stream = ExtResource("33_jq2sk")

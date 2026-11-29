@@ -1,7 +1,10 @@
 extends Camera2D
 
-var mousex
-var mousey
+var mx
+var my
+var start = false
+var follow = false
+var sy = -15800
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -10,10 +13,18 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	mousex = get_global_mouse_position().x
-	mousey = get_global_mouse_position().y
-	position.x = 25*dist_calc(mousex)
-	position.y = 25*dist_calc(mousey)
+	if start:
+		follow = true
+	#print(position.y)
+	#print(start)
+	mx = get_global_mouse_position().x
+	my = get_global_mouse_position().y
+	if start:
+		position.x = 25*dist_calc(mx)
+		position.y = 25*dist_calc(my)
+	else:
+		sy = sy-100*dist_calc(position.y)
+		position.y=sy
 	
 func dist_calc(num: float):
 	#print(num)

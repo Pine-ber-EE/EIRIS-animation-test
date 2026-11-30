@@ -18,16 +18,18 @@ The initial art was done in roughly 2 hours. After I made the art, I started to 
 
 The title screen transition was inspired by TerminalMontage's [Fruitless Quest of Naibu](https://www.youtube.com/watch?v=XAhoRD94yo8)!
 
+The mushrooms bounce more when the cursor gets closer!
+
 ## Credits
 
-Music Used:
+**Music Used:**
 
 "Cipher"
 Kevin MacLeod (incompetech.com)
 Licensed under Creative Commons: By Attribution 4.0
 http://creativecommons.org/licenses/by/4.0/
 
-Art & Code:
+**Art & Code:**
 
 All made by me!
 Made with kleki art software

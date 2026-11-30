@@ -5,6 +5,7 @@ var my
 var start = false
 var follow = false
 var sy = -15800
+var scroll = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -22,9 +23,11 @@ func _process(delta: float) -> void:
 	if start:
 		position.x = 25*dist_calc(mx)
 		position.y = 25*dist_calc(my)
-	else:
+	elif scroll:
 		sy = sy-100*dist_calc(position.y)
 		position.y=sy
+	else:
+		position.y = -15800
 	
 func dist_calc(num: float):
 	#print(num)

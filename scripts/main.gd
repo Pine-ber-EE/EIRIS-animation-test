@@ -6,14 +6,12 @@ var timer = 0
 var whoosh = 0
 var scroll = false
 
-# Called when the node enters the scene tree for the first time.
+
 func _ready() -> void:
 	$eiris.show()
 	$layer8.show()
-	pass # Replace with function body.
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	timer = timer + delta
 	if Input.is_action_just_pressed("ui_accept"):

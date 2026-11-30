@@ -207,14 +207,14 @@ position = Vector2(298, -15930)
 texture = ExtResource("11_4w656")
 
 [node name="cloud3" type="Sprite2D" parent="scrolldown" unique_id=1645530441]
-position = Vector2(262.125, -14696.4375)
-scale = Vector2(0.96827954, 2.2114358)
+position = Vector2(-239, -12396)
+scale = Vector2(0.96827954, 2.652188)
 texture = ExtResource("10_6iyjs")
 flip_h = true
 
 [node name="cloud4" type="Sprite2D" parent="scrolldown" unique_id=308879610]
-position = Vector2(-206, -11929)
-scale = Vector2(0.85622317, 3.317797)
+position = Vector2(265.25, -14733.5)
+scale = Vector2(0.6641631, 1.8347445)
 texture = ExtResource("11_4w656")
 flip_h = true
 
@@ -294,6 +294,7 @@ scroll_scale = Vector2(0.5, 0.5)
 scroll_offset = Vector2(300, 200)
 
 [node name="Sprite2D" type="Sprite2D" parent="gradient" unique_id=1909409092]
+modulate = Color(1, 1, 1, 0.5529412)
 position = Vector2(42.999992, -57.999992)
 scale = Vector2(1.266105, 1.4564394)
 texture = ExtResource("21_vke2r")
@@ -333,76 +334,128 @@ autoplay = "default"
 scroll_scale = Vector2(1.1, 1.1)
 script = ExtResource("19_ok6jj")
 
-[node name="mush1" type="Sprite2D" parent="layer7" unique_id=1720000299]
-position = Vector2(-560, 270)
+[node name="mush1" type="Node2D" parent="layer7" unique_id=460251764]
+position = Vector2(-560, 286)
+
+[node name="mush1sprite" type="Sprite2D" parent="layer7/mush1" unique_id=62474436]
+position = Vector2(-5, -15)
 texture = ExtResource("19_0rl1p")
 
-[node name="mush2" type="Sprite2D" parent="layer7" unique_id=875479644]
+[node name="mush2" type="Node2D" parent="layer7" unique_id=1155547909]
 position = Vector2(-436, 290)
+
+[node name="mush2sprtie" type="Sprite2D" parent="layer7/mush2" unique_id=1253495250]
+position = Vector2(-1, 0)
 texture = ExtResource("20_ok6jj")
 
-[node name="mush3" type="Sprite2D" parent="layer7" unique_id=1594273604]
-position = Vector2(-395, 277)
+[node name="mush3" type="Node2D" parent="layer7" unique_id=439869483]
+position = Vector2(-395, 293)
+
+[node name="mush3sprite" type="Sprite2D" parent="layer7/mush3" unique_id=1096904859]
+position = Vector2(2, -16)
 texture = ExtResource("22_facbu")
 
-[node name="mush4" type="Sprite2D" parent="layer7" unique_id=1145547302]
-position = Vector2(-292, 262)
+[node name="mush4" type="Node2D" parent="layer7" unique_id=755973368]
+position = Vector2(-292, 295)
+
+[node name="mush4sprite" type="Sprite2D" parent="layer7/mush4" unique_id=1592356648]
+position = Vector2(-6, -29)
 texture = ExtResource("23_b1qrp")
 
-[node name="mush5" type="Sprite2D" parent="layer7" unique_id=421659715]
-position = Vector2(-260, 273)
+[node name="mush5" type="Node2D" parent="layer7" unique_id=179273165]
+position = Vector2(-269, 294)
+
+[node name="mush4sprite" type="Sprite2D" parent="layer7/mush5" unique_id=898123973]
+position = Vector2(-1, -17)
 texture = ExtResource("24_come4")
 
-[node name="mush6" type="Sprite2D" parent="layer7" unique_id=1004663090]
-position = Vector2(47, 270)
+[node name="mush6" type="Node2D" parent="layer7" unique_id=1189997837]
+position = Vector2(48, 294)
+
+[node name="mush6sprite" type="Sprite2D" parent="layer7/mush6" unique_id=1934900423]
+position = Vector2(3, -21)
 texture = ExtResource("25_h8e4i")
 
-[node name="mush7" type="Sprite2D" parent="layer7" unique_id=1897323942]
-position = Vector2(192, 267)
+[node name="mush7" type="Node2D" parent="layer7" unique_id=604754547]
+position = Vector2(192, 298)
+
+[node name="mush7sprite" type="Sprite2D" parent="layer7/mush7" unique_id=1902468088]
+position = Vector2(2, -26)
 texture = ExtResource("26_0cp0l")
 
-[node name="mush8" type="Sprite2D" parent="layer7" unique_id=1555345438]
-position = Vector2(225, 288)
+[node name="mush8" type="Node2D" parent="layer7" unique_id=240143056]
+position = Vector2(226, 287)
+
+[node name="mush8sprite" type="Sprite2D" parent="layer7/mush8" unique_id=1195532544]
 texture = ExtResource("27_d2t1y")
 
-[node name="mush9" type="Sprite2D" parent="layer7" unique_id=783884997]
-position = Vector2(268, 279)
+[node name="mush9" type="Node2D" parent="layer7" unique_id=449104795]
+position = Vector2(268, 292)
+
+[node name="mush9sprite" type="Sprite2D" parent="layer7/mush9" unique_id=1971421305]
+position = Vector2(0, -15)
 texture = ExtResource("28_0n3wm")
 
-[node name="mush10" type="Sprite2D" parent="layer7" unique_id=695723346]
-position = Vector2(523, 268)
+[node name="mush10" type="Node2D" parent="layer7" unique_id=1597839092]
+position = Vector2(526, 284)
+
+[node name="mush10sprite" type="Sprite2D" parent="layer7/mush10" unique_id=202852420]
+position = Vector2(-7, -16)
 texture = ExtResource("29_qnost")
 
-[node name="mush11" type="Sprite2D" parent="layer7" unique_id=731738898]
+[node name="mush11" type="Node2D" parent="layer7" unique_id=254475736]
 position = Vector2(455, 285)
+
+[node name="mush11sprite" type="Sprite2D" parent="layer7/mush11" unique_id=134733756]
 texture = ExtResource("30_wnkbs")
 
-[node name="mush12" type="Sprite2D" parent="layer7" unique_id=636005085]
-position = Vector2(400, 271)
+[node name="mush12" type="Node2D" parent="layer7" unique_id=1583461350]
+position = Vector2(396, 282)
+
+[node name="mush12sprite" type="Sprite2D" parent="layer7/mush12" unique_id=1424939615]
+position = Vector2(5, -15)
 texture = ExtResource("31_wnkbs")
 
-[node name="mush13" type="Sprite2D" parent="layer7" unique_id=290875713]
-position = Vector2(-505, -236)
+[node name="mush13" type="Node2D" parent="layer7" unique_id=672382264]
+position = Vector2(-484, -226)
+
+[node name="mush13sprite" type="Sprite2D" parent="layer7/mush13" unique_id=612040784]
+position = Vector2(-16, -12)
 texture = ExtResource("32_f6a44")
 
-[node name="mush14" type="Sprite2D" parent="layer7" unique_id=1498742316]
-position = Vector2(-424, -248)
+[node name="mush14" type="Node2D" parent="layer7" unique_id=1986595542]
+position = Vector2(-422, -251)
+
+[node name="mush14sprite" type="Sprite2D" parent="layer7/mush14" unique_id=1383528917]
+position = Vector2(-1, 3)
 texture = ExtResource("33_uypp3")
 
-[node name="mush15" type="Sprite2D" parent="layer7" unique_id=666475329]
-position = Vector2(-371, -271)
+[node name="mush15" type="Node2D" parent="layer7" unique_id=440566326]
+position = Vector2(-375, -248)
+
+[node name="mush19" type="Sprite2D" parent="layer7/mush15" unique_id=2066103211]
+position = Vector2(4, -23)
 texture = ExtResource("34_blkrb")
 
-[node name="mush16" type="Sprite2D" parent="layer7" unique_id=2101824560]
-position = Vector2(-289, -275)
+[node name="mush16" type="Node2D" parent="layer7" unique_id=24352388]
+position = Vector2(-290, -255)
+
+[node name="mush16sprite" type="Sprite2D" parent="layer7/mush16" unique_id=2018572536]
+position = Vector2(1, -20)
 texture = ExtResource("35_abqjc")
 
-[node name="mush17" type="Sprite2D" parent="layer7" unique_id=863376685]
-position = Vector2(-225, -258)
+[node name="mush17" type="Node2D" parent="layer7" unique_id=164942477]
+position = Vector2(-231, -248)
+
+[node name="mush17sprite" type="Sprite2D" parent="layer7/mush17" unique_id=1164795337]
+position = Vector2(6, -10)
 texture = ExtResource("36_6iyjs")
 
-[node name="mush18" type="Sprite2D" parent="layer7" unique_id=961746096]
-position = Vector2(-323, -252)
+[node name="mush18" type="Node2D" parent="layer7" unique_id=1538763779]
+position = Vector2(-322, -253)
+
+[node name="mush18sprite" type="Sprite2D" parent="layer7/mush18" unique_id=154499240]
+position = Vector2(-1, 1)
 texture = ExtResource("30_wnkbs")
 
 [node name="layer8" type="Parallax2D" parent="." unique_id=1847696160]
@@ -455,11 +508,14 @@ stream = ExtResource("31_seu75")
 stream = ExtResource("33_jq2sk")
 
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1463717979]
+amount = 20
 texture = ExtResource("60_rm4vd")
+lifetime = 1.1500000000000001
 speed_scale = 5.0
+lifetime_randomness = 0.44
 emission_shape = 1
 emission_sphere_radius = 5.0
-gravity = Vector2(0, 100)
+gravity = Vector2(0, 5)
 angular_velocity_min = -1.0
 angular_velocity_max = 0.1
 scale_amount_min = 0.2

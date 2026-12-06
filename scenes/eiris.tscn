@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://cncnumegy0y6f"]
+
+[ext_resource type="Script" uid="uid://d1dujsc5v12al" path="res://scripts/eiris.gd" id="1_k5h4q"]
+[ext_resource type="Texture2D" uid="uid://kxse8hmn5vr6" path="res://assets/eiris/eyewhites.png" id="2_p20ch"]
+[ext_resource type="Script" uid="uid://crnewhougpmwf" path="res://scripts/iris.gd" id="3_vb1bh"]
+[ext_resource type="Texture2D" uid="uid://kpit71l26bbs" path="res://assets/eiris/eiris.png" id="4_q1k11"]
+[ext_resource type="Texture2D" uid="uid://cgqynuuku2jb" path="res://assets/eiris/highlights.png" id="5_8hito"]
+[ext_resource type="Texture2D" uid="uid://bsnme86obvhj2" path="res://assets/eiris/blink1.png" id="6_n5178"]
+[ext_resource type="Texture2D" uid="uid://0sas6aya3d44" path="res://assets/eiris/blink2.png" id="7_vjetd"]
+[ext_resource type="Texture2D" uid="uid://cgugxjwkvn1mf" path="res://assets/eiris/blink3.png" id="8_rgah7"]
+[ext_resource type="Texture2D" uid="uid://c4beqlbq8x0se" path="res://assets/eiris/blink4.png" id="9_aem8l"]
+[ext_resource type="Texture2D" uid="uid://d000f5eefabsn" path="res://assets/eiris/close.png" id="10_vxw5a"]
+[ext_resource type="Texture2D" uid="uid://doybhc641mb31" path="res://assets/eiris/outline.png" id="11_icbhq"]
+[ext_resource type="Script" uid="uid://cmo17fcn4u138" path="res://scripts/camera_2d.gd" id="12_faxlt"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dtx53"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_n5178")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vjetd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rgah7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_aem8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_vxw5a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rgah7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vjetd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_n5178")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 40.0
+}]
+
+[node name="eiris" type="Node2D" unique_id=1766601067]
+visible = false
+script = ExtResource("1_k5h4q")
+
+[node name="whites" type="Sprite2D" parent="." unique_id=31277095]
+scale = Vector2(0.044444375, 0.04444444)
+texture = ExtResource("2_p20ch")
+
+[node name="iris" type="CharacterBody2D" parent="." unique_id=1447411692]
+position = Vector2(0, -1)
+scale = Vector2(0.049875308, 0.04987539)
+script = ExtResource("3_vb1bh")
+
+[node name="Sprite2D" type="Sprite2D" parent="iris" unique_id=52488976]
+texture = ExtResource("4_q1k11")
+
+[node name="highlights" type="Sprite2D" parent="." unique_id=1584509676]
+scale = Vector2(0.049875308, 0.04987539)
+texture = ExtResource("5_8hito")
+
+[node name="blink anim" type="AnimatedSprite2D" parent="." unique_id=907368556]
+scale = Vector2(0.047863297, 0.04786325)
+sprite_frames = SubResource("SpriteFrames_dtx53")
+autoplay = "default"
+
+[node name="outline" type="Sprite2D" parent="." unique_id=1152138375]
+scale = Vector2(0.05470084, 0.054700855)
+texture = ExtResource("11_icbhq")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=32604271]
+scale = Vector2(0.047863297, 0.04786325)
+script = ExtResource("12_faxlt")

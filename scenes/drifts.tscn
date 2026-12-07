@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://pwxok8ywaumb" path="res://assets/drifts/city2.png" id="4_ywivj"]
 [ext_resource type="Texture2D" uid="uid://870kpu0gmkck" path="res://assets/drifts/platform1.png" id="5_tfjwy"]
 [ext_resource type="Texture2D" uid="uid://cbk1l32ndsmwf" path="res://assets/sparkle.png" id="6_ppbkn"]
+[ext_resource type="Texture2D" uid="uid://bkardwsdfud7b" path="res://assets/gradient.png" id="7_1351c"]
 [ext_resource type="Texture2D" uid="uid://bbj6wq0tiftjx" path="res://assets/drifts/items/item5.png" id="7_t6jl0"]
 [ext_resource type="Texture2D" uid="uid://c4xckf1lcjtsl" path="res://assets/drifts/items/item6.png" id="8_qsgph"]
 [ext_resource type="Script" uid="uid://dlv7p0b5mrpeg" path="res://scripts/mousetrail.gd" id="8_u28yb"]
@@ -17,6 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://jllgvenvydu7" path="res://assets/drifts/items/item8.png" id="10_1351c"]
 [ext_resource type="Script" uid="uid://d0oip41fpyty5" path="res://scripts/snow.gd" id="14_uhnbj"]
 [ext_resource type="AudioStream" uid="uid://c1g1u7ikvwhdj" path="res://assets/music/EnchantedValley.mp3" id="16_qsgph"]
+[ext_resource type="Texture2D" uid="uid://cbedhvcrgaypq" path="res://assets/mushrooms/buttonMush.png" id="18_gd57b"]
 
 [sub_resource type="Gradient" id="Gradient_i7dde"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
@@ -78,6 +80,16 @@ gravity = Vector2(-400, 980)
 initial_velocity_max = 50.0
 scale_amount_min = 0.6
 color = Color(1, 1, 1, 0.5058824)
+
+[node name="gradient" type="Parallax2D" parent="." unique_id=26591867]
+scroll_scale = Vector2(0.5, 0.5)
+scroll_offset = Vector2(300, 200)
+
+[node name="Sprite2D" type="Sprite2D" parent="gradient" unique_id=2126845544]
+modulate = Color(1, 1, 1, 0.5529412)
+position = Vector2(42.999992, -57.999992)
+scale = Vector2(1.266105, 1.4564394)
+texture = ExtResource("7_1351c")
 
 [node name="layer4" type="Parallax2D" parent="." unique_id=1381377374]
 
@@ -162,6 +174,11 @@ offset_top = -288.0
 offset_right = 517.0
 offset_bottom = -240.0
 text = "next"
+
+[node name="Sprite2D" type="Sprite2D" parent="Button" unique_id=940130702]
+position = Vector2(28, 18)
+scale = Vector2(0.3463686, 0.34636864)
+texture = ExtResource("18_gd57b")
 
 [node name="audio" type="Node2D" parent="." unique_id=267020063]
 

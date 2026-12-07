@@ -50,6 +50,7 @@
 [ext_resource type="AudioStream" uid="uid://bwmpfv7qkb5fn" path="res://assets/whoo.mp3" id="48_673bd"]
 [ext_resource type="Texture2D" uid="uid://cbk1l32ndsmwf" path="res://assets/sparkle.png" id="49_akjxb"]
 [ext_resource type="Script" uid="uid://ct2nbdej5o5up" path="res://scripts/cpu_particles_2d.gd" id="50_vrx01"]
+[ext_resource type="Texture2D" uid="uid://31d4vhsxglk1" path="res://assets/drifts/buttonSnow.png" id="51_bjg73"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4w656"]
 load_path = "res://.godot/imported/backback.png-9c497143b271b1e707227ffa3fd61549.ctex"
@@ -457,5 +458,10 @@ offset_top = -288.0
 offset_right = 517.0
 offset_bottom = -240.0
 text = "next"
+
+[node name="Sprite2D" type="Sprite2D" parent="Button" unique_id=246225814]
+position = Vector2(27, 25)
+scale = Vector2(0.3463686, 0.34636864)
+texture = ExtResource("51_bjg73")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

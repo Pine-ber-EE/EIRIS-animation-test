@@ -452,9 +452,10 @@ color_ramp = SubResource("Gradient_dtx53")
 script = ExtResource("50_vrx01")
 
 [node name="Button" type="Button" parent="." unique_id=464184098]
-offset_left = 504.0
-offset_top = -27.0
-offset_right = 556.0
-offset_bottom = 21.0
+offset_left = 465.0
+offset_top = -288.0
+offset_right = 517.0
+offset_bottom = -240.0
+text = "next"
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

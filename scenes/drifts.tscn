@@ -8,8 +8,14 @@
 [ext_resource type="Texture2D" uid="uid://tiqn6kv30ohm" path="res://assets/drifts/city.png" id="3_1rc64"]
 [ext_resource type="Texture2D" uid="uid://8gnx5uwn3xfh" path="res://assets/backgroundgradient.png" id="3_rpqa5"]
 [ext_resource type="Texture2D" uid="uid://pwxok8ywaumb" path="res://assets/drifts/city2.png" id="4_ywivj"]
+[ext_resource type="Texture2D" uid="uid://870kpu0gmkck" path="res://assets/drifts/platform1.png" id="5_tfjwy"]
 [ext_resource type="Texture2D" uid="uid://cbk1l32ndsmwf" path="res://assets/sparkle.png" id="6_ppbkn"]
+[ext_resource type="Texture2D" uid="uid://bbj6wq0tiftjx" path="res://assets/drifts/items/item5.png" id="7_t6jl0"]
+[ext_resource type="Texture2D" uid="uid://c4xckf1lcjtsl" path="res://assets/drifts/items/item6.png" id="8_qsgph"]
 [ext_resource type="Script" uid="uid://dlv7p0b5mrpeg" path="res://scripts/mousetrail.gd" id="8_u28yb"]
+[ext_resource type="Texture2D" uid="uid://cavx3qc5m0k7u" path="res://assets/drifts/items/item7.png" id="9_uhnbj"]
+[ext_resource type="Texture2D" uid="uid://jllgvenvydu7" path="res://assets/drifts/items/item8.png" id="10_1351c"]
+[ext_resource type="AudioStream" uid="uid://c1g1u7ikvwhdj" path="res://assets/music/EnchantedValley.mp3" id="16_qsgph"]
 
 [sub_resource type="Gradient" id="Gradient_i7dde"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
@@ -43,26 +49,7 @@ position = Vector2(80, 62)
 scale = Vector2(1.2581198, 1.2581197)
 texture = ExtResource("4_ywivj")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=358912555]
-position = Vector2(-6, -13)
-scale = Vector2(1.2962964, 1.2962964)
-texture = ExtResource("2_i7dde")
-
-[node name="eiris" parent="." unique_id=1766601067 instance=ExtResource("1_hniy3")]
-visible = true
-
-[node name="snow" type="CPUParticles2D" parent="." unique_id=876082663]
-position = Vector2(224, -460)
-amount = 300
-texture = ExtResource("2_ayy27")
-lifetime = 3.0
-fixed_fps = 24
-emission_shape = 3
-emission_rect_extents = Vector2(1000, 1)
-gravity = Vector2(-200, 980)
-initial_velocity_max = 50.0
-
-[node name="CPUParticles2D2" type="CPUParticles2D" parent="." unique_id=658753107]
+[node name="CPUParticles2D2" type="CPUParticles2D" parent="layer3" unique_id=658753107]
 position = Vector2(0, 428)
 amount = 70
 texture = ExtResource("3_rpqa5")
@@ -77,6 +64,65 @@ initial_velocity_min = 200.0
 initial_velocity_max = 400.0
 color = Color(1.752041, 3.4296749, 3.8024824, 1)
 color_ramp = SubResource("Gradient_i7dde")
+
+[node name="layer4" type="Parallax2D" parent="." unique_id=1381377374]
+
+[node name="Sprite2D" type="Sprite2D" parent="layer4" unique_id=852459288]
+position = Vector2(4, 138)
+texture = ExtResource("5_tfjwy")
+
+[node name="layer5" type="Parallax2D" parent="." unique_id=1881681774]
+
+[node name="item5" type="Sprite2D" parent="layer5" unique_id=225558383]
+z_index = 1
+position = Vector2(-104, 87)
+texture = ExtResource("7_t6jl0")
+
+[node name="item6" type="Sprite2D" parent="layer5" unique_id=1814552849]
+position = Vector2(-51, 59)
+texture = ExtResource("8_qsgph")
+
+[node name="item7" type="Sprite2D" parent="layer5" unique_id=1977235376]
+z_index = 1
+position = Vector2(25, 83)
+texture = ExtResource("9_uhnbj")
+
+[node name="Sprite2D" type="Sprite2D" parent="layer5" unique_id=2006150187]
+position = Vector2(94, 60)
+texture = ExtResource("10_1351c")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=358912555]
+position = Vector2(-6, -13)
+scale = Vector2(1.2962964, 1.2962964)
+texture = ExtResource("2_i7dde")
+
+[node name="snowback" type="CPUParticles2D" parent="." unique_id=1272030423]
+position = Vector2(224, -460)
+amount = 300
+texture = ExtResource("2_ayy27")
+lifetime = 3.0
+fixed_fps = 24
+emission_shape = 3
+emission_rect_extents = Vector2(1000, 1)
+gravity = Vector2(-400, 980)
+initial_velocity_max = 50.0
+scale_amount_min = 0.6
+scale_amount_max = 0.6
+color = Color(1, 1, 1, 0.5058824)
+
+[node name="eiris" parent="." unique_id=1766601067 instance=ExtResource("1_hniy3")]
+visible = true
+
+[node name="snow" type="CPUParticles2D" parent="." unique_id=876082663]
+position = Vector2(224, -460)
+amount = 300
+texture = ExtResource("2_ayy27")
+lifetime = 3.0
+fixed_fps = 24
+emission_shape = 3
+emission_rect_extents = Vector2(1000, 1)
+gravity = Vector2(-400, 980)
+initial_velocity_max = 50.0
 
 [node name="mousetrail" type="CPUParticles2D" parent="." unique_id=1584905200]
 amount = 20
@@ -94,3 +140,18 @@ scale_amount_max = 0.5
 color = Color(4.805124, 4.805124, 4.805124, 1)
 color_ramp = SubResource("Gradient_1rc64")
 script = ExtResource("8_u28yb")
+
+[node name="Button" type="Button" parent="." unique_id=1248003744]
+offset_left = 465.0
+offset_top = -288.0
+offset_right = 517.0
+offset_bottom = -240.0
+text = "next"
+
+[node name="audio" type="Node2D" parent="." unique_id=267020063]
+
+[node name="enchantedvalley" type="AudioStreamPlayer2D" parent="audio" unique_id=1236274450]
+stream = ExtResource("16_qsgph")
+autoplay = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

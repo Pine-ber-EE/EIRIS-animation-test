@@ -11,3 +11,8 @@ func _process(delta: float) -> void:
 	$eiris/Camera2D.start = true
 	$eiris/Camera2D.follow = true
 	pass
+
+
+func _on_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/main.tscn")
+	print(get_node("root/main"))

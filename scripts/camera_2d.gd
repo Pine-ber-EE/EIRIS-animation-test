@@ -9,9 +9,6 @@ var scroll = false
 
 
 func _process(delta: float) -> void:
-	print(start)
-	print(position.x)
-	print(position.y)
 	if start:
 		follow = true
 	mx = get_global_mouse_position().x

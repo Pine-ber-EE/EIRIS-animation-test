@@ -1,18 +1,24 @@
 extends Node2D
 
 var bmp = 75
-var start = false
+var start = true
 var timer = 0
 var whoosh = 0
-var scroll = false
+var scroll = true
 
 
 func _ready() -> void:
+	start = Global.start
+	scroll = Global.scroll
+	whoosh = Global.whoosh
 	$eiris.show()
 	$layer8.show()
 
 
 func _process(delta: float) -> void:
+	Global.whoosh = whoosh
+	Global.scroll = scroll
+	Global.start = start
 	timer = timer + delta
 	if Input.is_action_just_pressed("ui_accept"):
 		scroll = true

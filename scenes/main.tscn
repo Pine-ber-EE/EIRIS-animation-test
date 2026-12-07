@@ -436,6 +436,18 @@ stream = ExtResource("47_gr8w0")
 [node name="whoo" type="AudioStreamPlayer" parent="audio" unique_id=1464256494]
 stream = ExtResource("48_673bd")
 
+[node name="Button" type="Button" parent="." unique_id=464184098]
+offset_left = 465.0
+offset_top = -288.0
+offset_right = 517.0
+offset_bottom = -240.0
+text = "next"
+
+[node name="Sprite2D" type="Sprite2D" parent="Button" unique_id=246225814]
+position = Vector2(27, 25)
+scale = Vector2(0.3463686, 0.34636864)
+texture = ExtResource("51_bjg73")
+
 [node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1463717979]
 amount = 20
 texture = ExtResource("49_akjxb")
@@ -451,17 +463,5 @@ scale_amount_min = 0.2
 scale_amount_max = 0.5
 color_ramp = SubResource("Gradient_dtx53")
 script = ExtResource("50_vrx01")
-
-[node name="Button" type="Button" parent="." unique_id=464184098]
-offset_left = 465.0
-offset_top = -288.0
-offset_right = 517.0
-offset_bottom = -240.0
-text = "next"
-
-[node name="Sprite2D" type="Sprite2D" parent="Button" unique_id=246225814]
-position = Vector2(27, 25)
-scale = Vector2(0.3463686, 0.34636864)
-texture = ExtResource("51_bjg73")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

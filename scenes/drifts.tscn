@@ -16,12 +16,15 @@
 [ext_resource type="Script" uid="uid://dlv7p0b5mrpeg" path="res://scripts/mousetrail.gd" id="8_u28yb"]
 [ext_resource type="Texture2D" uid="uid://cavx3qc5m0k7u" path="res://assets/drifts/items/item7.png" id="9_uhnbj"]
 [ext_resource type="Texture2D" uid="uid://jllgvenvydu7" path="res://assets/drifts/items/item8.png" id="10_1351c"]
+[ext_resource type="Texture2D" uid="uid://bcpa10mqr56x" path="res://assets/drifts/items/item9.png" id="13_gd57b"]
 [ext_resource type="Script" uid="uid://d0oip41fpyty5" path="res://scripts/snow.gd" id="14_uhnbj"]
 [ext_resource type="AudioStream" uid="uid://c1g1u7ikvwhdj" path="res://assets/music/EnchantedValley.mp3" id="16_qsgph"]
-[ext_resource type="Texture2D" uid="uid://cbedhvcrgaypq" path="res://assets/mushrooms/buttonMush.png" id="18_gd57b"]
 
 [sub_resource type="Gradient" id="Gradient_i7dde"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bkfj7"]
+load_path = "res://.godot/imported/buttonMush.png-097e94e4ca7c2b78f02401f1e8a1984e.ctex"
 
 [sub_resource type="Gradient" id="Gradient_1rc64"]
 offsets = PackedFloat32Array(0, 0.8636364)
@@ -101,21 +104,25 @@ texture = ExtResource("5_tfjwy")
 
 [node name="item5" type="Sprite2D" parent="layer5" unique_id=225558383]
 z_index = 1
-position = Vector2(-104, 87)
+position = Vector2(-74, 84)
 texture = ExtResource("7_t6jl0")
 
 [node name="item6" type="Sprite2D" parent="layer5" unique_id=1814552849]
-position = Vector2(-51, 59)
+position = Vector2(-33, 59)
 texture = ExtResource("8_qsgph")
 
 [node name="item7" type="Sprite2D" parent="layer5" unique_id=1977235376]
 z_index = 1
-position = Vector2(25, 83)
+position = Vector2(36, 80)
 texture = ExtResource("9_uhnbj")
 
-[node name="Sprite2D" type="Sprite2D" parent="layer5" unique_id=2006150187]
-position = Vector2(94, 60)
+[node name="item8" type="Sprite2D" parent="layer5" unique_id=2006150187]
+position = Vector2(99, 65)
 texture = ExtResource("10_1351c")
+
+[node name="item9" type="Sprite2D" parent="layer5" unique_id=952641745]
+position = Vector2(-126, 54)
+texture = ExtResource("13_gd57b")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=358912555]
 position = Vector2(-6, -13)
@@ -151,23 +158,6 @@ script = ExtResource("14_uhnbj")
 [node name="eiris" parent="." unique_id=1766601067 instance=ExtResource("1_hniy3")]
 visible = true
 
-[node name="mousetrail" type="CPUParticles2D" parent="." unique_id=1584905200]
-amount = 20
-texture = ExtResource("6_ppbkn")
-lifetime = 1.15
-speed_scale = 5.0
-lifetime_randomness = 0.44
-emission_shape = 1
-emission_sphere_radius = 5.0
-gravity = Vector2(0, 5)
-angular_velocity_min = -1.0
-angular_velocity_max = 0.1
-scale_amount_min = 0.2
-scale_amount_max = 0.5
-color = Color(4.805124, 4.805124, 4.805124, 1)
-color_ramp = SubResource("Gradient_1rc64")
-script = ExtResource("8_u28yb")
-
 [node name="Button" type="Button" parent="." unique_id=1248003744]
 offset_left = 465.0
 offset_top = -288.0
@@ -178,7 +168,24 @@ text = "next"
 [node name="Sprite2D" type="Sprite2D" parent="Button" unique_id=940130702]
 position = Vector2(28, 18)
 scale = Vector2(0.3463686, 0.34636864)
-texture = ExtResource("18_gd57b")
+texture = SubResource("CompressedTexture2D_bkfj7")
+
+[node name="mousetrail" type="CPUParticles2D" parent="." unique_id=1584905200]
+amount = 20
+texture = ExtResource("6_ppbkn")
+lifetime = 1.15
+speed_scale = 5.0
+lifetime_randomness = 0.44
+emission_shape = 1
+emission_sphere_radius = 5.0
+gravity = Vector2(0, 100)
+angular_velocity_min = -1.0
+angular_velocity_max = 0.1
+scale_amount_min = 0.2
+scale_amount_max = 0.5
+color = Color(4.805124, 4.805124, 4.805124, 1)
+color_ramp = SubResource("Gradient_1rc64")
+script = ExtResource("8_u28yb")
 
 [node name="audio" type="Node2D" parent="." unique_id=267020063]
 

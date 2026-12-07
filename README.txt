@@ -20,6 +20,15 @@ The title screen transition was inspired by TerminalMontage's [Fruitless Quest o
 
 The mushrooms bounce more when the cursor gets closer!
 
+## Biomes
+
+*Shroomlands:*
+The humidity of the air underground is growing some fungal delights
+
+*Drifts:*
+Snow begins to fall on a once enchanting civilization
+	
+
 ## Credits
 
 **Music Used:**

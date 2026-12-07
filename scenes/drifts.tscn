@@ -3,15 +3,32 @@
 [ext_resource type="PackedScene" uid="uid://cncnumegy0y6f" path="res://scenes/eiris.tscn" id="1_hniy3"]
 [ext_resource type="Script" uid="uid://v26b8kn1mhp7" path="res://scripts/drifts.gd" id="1_t6jl0"]
 [ext_resource type="Texture2D" uid="uid://54se6jx02qgb" path="res://assets/drifts/snow.png" id="2_ayy27"]
+[ext_resource type="Texture2D" uid="uid://cv1qm7e0xuk0e" path="res://assets/drifts/character.png" id="2_i7dde"]
+[ext_resource type="Texture2D" uid="uid://cxqoj1wojo6co" path="res://assets/drifts/background.png" id="2_u28yb"]
 [ext_resource type="Texture2D" uid="uid://8gnx5uwn3xfh" path="res://assets/backgroundgradient.png" id="3_rpqa5"]
+[ext_resource type="Texture2D" uid="uid://cbk1l32ndsmwf" path="res://assets/sparkle.png" id="6_ppbkn"]
+[ext_resource type="Script" uid="uid://dlv7p0b5mrpeg" path="res://scripts/mousetrail.gd" id="8_u28yb"]
 
 [sub_resource type="Gradient" id="Gradient_i7dde"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="Gradient_1rc64"]
+offsets = PackedFloat32Array(0, 0.8636364)
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
 [node name="drifts" type="Node2D" unique_id=1399355911]
 script = ExtResource("1_t6jl0")
 
 [node name="layer1" type="Parallax2D" parent="." unique_id=634092090]
+
+[node name="Sprite2D" type="Sprite2D" parent="layer1" unique_id=388352977]
+scale = Vector2(1.7880342, 1.7880342)
+texture = ExtResource("2_u28yb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=358912555]
+position = Vector2(-6, -13)
+scale = Vector2(1.2962964, 1.2962964)
+texture = ExtResource("2_i7dde")
 
 [node name="eiris" parent="." unique_id=1766601067 instance=ExtResource("1_hniy3")]
 visible = true
@@ -21,16 +38,19 @@ position = Vector2(224, -460)
 amount = 300
 texture = ExtResource("2_ayy27")
 lifetime = 3.0
+fixed_fps = 24
 emission_shape = 3
 emission_rect_extents = Vector2(1000, 1)
 gravity = Vector2(-200, 980)
 initial_velocity_max = 50.0
 
 [node name="CPUParticles2D2" type="CPUParticles2D" parent="." unique_id=658753107]
-position = Vector2(0, 359)
-amount = 50
+position = Vector2(0, 428)
+amount = 70
 texture = ExtResource("3_rpqa5")
+lifetime = 1.5
 speed_scale = 0.5
+fixed_fps = 24
 emission_shape = 3
 emission_rect_extents = Vector2(800, 1)
 direction = Vector2(0, -1)
@@ -39,3 +59,20 @@ initial_velocity_min = 200.0
 initial_velocity_max = 400.0
 color = Color(1.752041, 3.4296749, 3.8024824, 1)
 color_ramp = SubResource("Gradient_i7dde")
+
+[node name="mousetrail" type="CPUParticles2D" parent="." unique_id=1584905200]
+amount = 20
+texture = ExtResource("6_ppbkn")
+lifetime = 1.15
+speed_scale = 5.0
+lifetime_randomness = 0.44
+emission_shape = 1
+emission_sphere_radius = 5.0
+gravity = Vector2(0, 5)
+angular_velocity_min = -1.0
+angular_velocity_max = 0.1
+scale_amount_min = 0.2
+scale_amount_max = 0.5
+color = Color(4.805124, 4.805124, 4.805124, 1)
+color_ramp = SubResource("Gradient_1rc64")
+script = ExtResource("8_u28yb")

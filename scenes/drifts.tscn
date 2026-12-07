@@ -5,7 +5,9 @@
 [ext_resource type="Texture2D" uid="uid://54se6jx02qgb" path="res://assets/drifts/snow.png" id="2_ayy27"]
 [ext_resource type="Texture2D" uid="uid://cv1qm7e0xuk0e" path="res://assets/drifts/character.png" id="2_i7dde"]
 [ext_resource type="Texture2D" uid="uid://cxqoj1wojo6co" path="res://assets/drifts/background.png" id="2_u28yb"]
+[ext_resource type="Texture2D" uid="uid://tiqn6kv30ohm" path="res://assets/drifts/city.png" id="3_1rc64"]
 [ext_resource type="Texture2D" uid="uid://8gnx5uwn3xfh" path="res://assets/backgroundgradient.png" id="3_rpqa5"]
+[ext_resource type="Texture2D" uid="uid://pwxok8ywaumb" path="res://assets/drifts/city2.png" id="4_ywivj"]
 [ext_resource type="Texture2D" uid="uid://cbk1l32ndsmwf" path="res://assets/sparkle.png" id="6_ppbkn"]
 [ext_resource type="Script" uid="uid://dlv7p0b5mrpeg" path="res://scripts/mousetrail.gd" id="8_u28yb"]
 
@@ -25,6 +27,22 @@ script = ExtResource("1_t6jl0")
 scale = Vector2(1.7880342, 1.7880342)
 texture = ExtResource("2_u28yb")
 
+[node name="layer2" type="Parallax2D" parent="." unique_id=2060593257]
+scroll_scale = Vector2(0.8, 0.8)
+
+[node name="Sprite2D" type="Sprite2D" parent="layer2" unique_id=1432453484]
+position = Vector2(80, 62)
+scale = Vector2(1.2581198, 1.2581197)
+texture = ExtResource("3_1rc64")
+
+[node name="layer3" type="Parallax2D" parent="." unique_id=1518554963]
+scroll_scale = Vector2(0.9, 0.9)
+
+[node name="Sprite2D" type="Sprite2D" parent="layer3" unique_id=2122797255]
+position = Vector2(80, 62)
+scale = Vector2(1.2581198, 1.2581197)
+texture = ExtResource("4_ywivj")
+
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=358912555]
 position = Vector2(-6, -13)
 scale = Vector2(1.2962964, 1.2962964)
@@ -33,7 +51,7 @@ texture = ExtResource("2_i7dde")
 [node name="eiris" parent="." unique_id=1766601067 instance=ExtResource("1_hniy3")]
 visible = true
 
-[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=876082663]
+[node name="snow" type="CPUParticles2D" parent="." unique_id=876082663]
 position = Vector2(224, -460)
 amount = 300
 texture = ExtResource("2_ayy27")

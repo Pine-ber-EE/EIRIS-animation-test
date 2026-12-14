@@ -13,6 +13,7 @@ func _ready() -> void:
 	whoosh = Global.whoosh
 	$eiris.show()
 	$layer8.show()
+	$eiris.rotation = 0
 
 
 func _process(delta: float) -> void:

@@ -124,11 +124,6 @@ texture = ExtResource("10_1351c")
 position = Vector2(-126, 54)
 texture = ExtResource("13_gd57b")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=358912555]
-position = Vector2(-6, -13)
-scale = Vector2(1.2962964, 1.2962964)
-texture = ExtResource("2_i7dde")
-
 [node name="snow" type="CPUParticles2D" parent="." unique_id=876082663]
 position = Vector2(244, -704)
 amount = 300
@@ -157,6 +152,12 @@ script = ExtResource("14_uhnbj")
 
 [node name="eiris" parent="." unique_id=1766601067 instance=ExtResource("1_hniy3")]
 visible = true
+z_index = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="eiris" unique_id=358912555]
+position = Vector2(-6, -13)
+scale = Vector2(1.2962964, 1.2962964)
+texture = ExtResource("2_i7dde")
 
 [node name="Button" type="Button" parent="." unique_id=1248003744]
 offset_left = 465.0

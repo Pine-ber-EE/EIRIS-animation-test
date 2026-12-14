@@ -47,13 +47,16 @@ animations = [{
 
 [node name="eiris" type="Node2D" unique_id=1766601067]
 visible = false
+z_index = 3
 script = ExtResource("1_k5h4q")
 
 [node name="whites" type="Sprite2D" parent="." unique_id=31277095]
+z_index = 1
 scale = Vector2(0.044444375, 0.04444444)
 texture = ExtResource("2_p20ch")
 
 [node name="iris" type="CharacterBody2D" parent="." unique_id=1447411692]
+z_index = 1
 position = Vector2(0, -1)
 scale = Vector2(0.049875308, 0.04987539)
 script = ExtResource("3_vb1bh")
@@ -62,18 +65,22 @@ script = ExtResource("3_vb1bh")
 texture = ExtResource("4_q1k11")
 
 [node name="highlights" type="Sprite2D" parent="." unique_id=1584509676]
+z_index = 1
 scale = Vector2(0.049875308, 0.04987539)
 texture = ExtResource("5_8hito")
 
 [node name="blink anim" type="AnimatedSprite2D" parent="." unique_id=907368556]
+z_index = 1
 scale = Vector2(0.047863297, 0.04786325)
 sprite_frames = SubResource("SpriteFrames_dtx53")
 autoplay = "default"
 
 [node name="outline" type="Sprite2D" parent="." unique_id=1152138375]
+z_index = 1
 scale = Vector2(0.05470084, 0.054700855)
 texture = ExtResource("11_icbhq")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=32604271]
+z_index = 1
 scale = Vector2(0.047863297, 0.04786325)
 script = ExtResource("12_faxlt")
